@@ -30,11 +30,11 @@ const formSchema = z.object({
     .email({ message: "Email is invalid" }),
   contactNumber: z
     .string()
-    .min(10, { message: "Contact number must be at least 10 digits" })
-    .refine(
-      (v) => /^\+?[1-9]\d{1,14}$/.test(v),
-      { message: "Contact number is invalid" }
-    ),
+    .min(1, { message: "Contact number is required" })
+    // accept how people actually type numbers: "(480) 791-5581", "+1 480 791 5581"
+    .refine((v) => /^[\d\s()+.-]+$/.test(v) && /^\+?[1-9]\d{9,14}$/.test(v.replace(/[\s().-]/g, "")), {
+      message: "Enter a valid phone number with area code",
+    }),
   message: z.string().min(1, { message: "Message is required" }),
 });
 
