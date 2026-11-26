@@ -4,6 +4,9 @@ const nextConfig: NextConfig = {
   // output: "export",
   /* config options here */
   images: {
+    // Cloudinary resizes product photos; see src/lib/imageLoader.ts
+    loader: "custom",
+    loaderFile: "./src/lib/imageLoader.ts",
     remotePatterns: [
       {
         protocol: "https",
