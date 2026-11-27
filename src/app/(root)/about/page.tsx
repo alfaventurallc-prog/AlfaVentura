@@ -1,5 +1,4 @@
 import AboutBannerSection from "@/components/AboutBannerSection";
-import MeetTeamSection from "@/components/MeetTeamSection";
 import ValuesSection from "@/components/ValuesSection";
 import type { Metadata } from "next";
 
@@ -15,7 +14,6 @@ const AboutPage = () => {
     <div>
       <AboutBannerSection />
       <ValuesSection />
-      <MeetTeamSection />
     </div>
   );
 };
