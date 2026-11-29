@@ -4,7 +4,7 @@ import { getProducts } from "@/actions/products";
 import type { VisualizerProduct } from "../../../../types";
 
 export const metadata: Metadata = {
-  title: "3D Quartz Visualizer - Design Your Kitchen, Bath & More",
+  title: "3D Quartz Countertop Visualizer",
   description:
     "Try any Alfa Ventura quartz slab on countertops, backsplashes, vanities and feature walls in a free 3D room visualizer, then request a quote for your design.",
   alternates: { canonical: "/visualizer" },

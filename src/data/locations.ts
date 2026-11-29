@@ -26,7 +26,7 @@ export const LOCATIONS: Record<string, ServiceArea> = {
     city: "Indianapolis",
     state: "IN",
     stateName: "Indiana",
-    title: "Quartz Countertops & Quartz Slabs in Indianapolis, IN",
+    title: "Quartz Countertops & Slabs in Indianapolis, IN",
     description:
       "Engineered quartz slabs, countertops and vanity tops delivered in Indianapolis, IN, with fabrication and installation, cabinets and SPC flooring. Request a quote today.",
     h1: "Quartz Countertops & Quartz Slabs in Indianapolis, IN",

@@ -7,13 +7,13 @@ import { SITE_NAME, metaText } from "./seo";
  * description. */
 const CATEGORY_SEO: Record<string, { title: string; description: string; h1?: string }> = {
   "engineered-quartz-slab": {
-    title: "Engineered Quartz Slabs - 150+ Designs for US Projects",
+    title: "Engineered Quartz Slabs - 150+ Designs",
     h1: "Engineered Quartz Slabs",
     description:
       "Shop 150+ engineered quartz slab designs: Calacatta, Carrara, Statuario, speckled and solid colors. Supplied across the USA for countertops, vanities and walls.",
   },
   "countertops-vanities": {
-    title: "Quartz Countertops & Vanity Tops - Calacatta, Carrara & More",
+    title: "Quartz Countertops & Vanity Tops",
     h1: "Quartz Countertops & Vanity Tops",
     description:
       "Quartz countertop and vanity top designs from Alfa Ventura: white, grey, black and gold-veined slabs for kitchens and bathrooms across the USA. Get a quote.",

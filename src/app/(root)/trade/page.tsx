@@ -6,7 +6,7 @@ import { COLLECTIONS, collectionPath, type ContentSection, type Faq } from "@/da
 import { BUSINESS, breadcrumbJsonLd, jsonLdScript } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Wholesale Quartz Slabs for Fabricators, Contractors & Designers",
+  title: "Wholesale Quartz Slabs for Fabricators",
   description:
     "Trade supply of engineered quartz slabs, cut-to-size countertops, vanity tops, cabinets and SPC flooring for US fabricators, builders, contractors and designers. Request trade pricing.",
   alternates: { canonical: "/trade" },

@@ -22,7 +22,7 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Engineered Quartz Slabs & Countertops Supplier in the USA | Alfa Ventura",
+    default: "Engineered Quartz Slabs & Countertops USA | Alfa Ventura",
     template: "%s | Alfa Ventura",
   },
   description:

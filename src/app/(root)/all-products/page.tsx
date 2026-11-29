@@ -5,7 +5,7 @@ import LoadingSpinner from "@/components/LoadingSpinner";
 import AllProductsContent from "@/components/AllProductsContent";
 
 export const metadata: Metadata = {
-  title: "All Products - Quartz Slabs, Cabinets & SPC Flooring",
+  title: "Quartz Slabs, Cabinets & SPC Flooring",
   description:
     "Browse Alfa Ventura's full range: 150+ engineered quartz slab designs (Calacatta, Carrara, Statuario and more), kitchen cabinets and SPC flooring for US projects.",
   alternates: { canonical: "/all-products" },

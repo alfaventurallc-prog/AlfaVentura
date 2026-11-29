@@ -372,7 +372,7 @@ export const GUIDES: Record<string, Guide> = {
     related: ["calacatta", "white", "grey"],
   },
   "quartz-countertop-buying-guide": {
-    title: "Quartz Countertop Buying Guide for Homeowners & Contractors",
+    title: "Quartz Countertop Buying Guide",
     description:
       "How to choose a quartz countertop: colors and veining, thickness, edge profiles, seams and how to order samples. A practical buying guide for US projects.",
     h1: "Quartz Countertop Buying Guide",
